@@ -1,0 +1,23 @@
+[project]
+name = "deepresearch"
+version = "0.1.0"
+description = "深度报告拆解多Agent系统 - 基于LangGraph + 智谱GLM-5"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=0.3.23",
+    "langchain-openai>=0.3.12",
+    "langgraph>=0.4.1",
+    "httpx>=0.28.1",
+    "pydantic>=2.11.3",
+    "rich>=14.0.0",
+    "typer>=0.15.2",
+    "python-dotenv>=1.1.0",
+]
+
+[project.scripts]
+deepresearch = "deepresearch.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
